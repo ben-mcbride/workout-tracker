@@ -1,9 +1,10 @@
-const CACHE = 'workout-tracker-v2';
+const CACHE = 'workout-tracker-v2-home';
 const SHELL = [
   './',
   './index.html',
   './manifest.webmanifest',
   './chart.umd.min.js',
+  './apple-touch-icon.png',
   './icon-192.png',
   './icon-512.png',
   './sw.js'
